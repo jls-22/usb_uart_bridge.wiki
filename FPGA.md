@@ -1,8 +1,60 @@
 # Artix 7 FPGA
 
-This section will cover the basic functionality of the FPGA used in the Nexys Video development board. The primary focus will be with the necessary resources needed for the USB to UART bridge project.
+This page will cover the basic functionality of the FPGA used in the Nexys Video development board. The primary focus will be with the necessary resources needed for the USB to UART bridge project.
 
-1. Artix 7 XC7A200T-1SBG484C FPGA
+## Artix 7 XC7A200T-1SBG484C
 
+### Part Number Breakdown
+* XC7A200T - Device Type - XC7A = Artix 7 - 200T = ???
+* 1 - Speed Grade - ??
+* SB - Package Type - Flip-Chip Lidless BGA (0.8 mm Pitch) 
+* G - Pb-Free Markings
+* 484 - Number of pins
+* C - Temperature Range - Commercial = Tj = 0C to +85C
 
+![Part Number Breakdown](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20Breakdown.png)
 
+### Features and Capabilities Summary
+* Logic Cells = 215,360
+* Configurable Logic Blocks (CLBs)
+* * Slices = 33,650
+* * * Each slice contains:
+* * * * 4 ??? (LUTs) 
+* * * * 8 Flip-Flops
+* * * * Some slices can use their LUTs as distributed ??? (RAM) or ??? (SRLs) 
+* * Max Distributed RAM (Kb) = 2,888
+* DSP48E1 Slices = 740
+* * Each DSP Slices contains:
+* * * Pre-Adder
+* * * 25 x 18 Multiplier
+* * * Adder
+* * * Accumulator
+* Block RAM Blocks
+* * 18 Kb = 730
+* * 36 Kb = 365
+* * Max Kb = 13,140
+* * **NOTE:** Block RAMs are fundamentally 36 Kb in size; each block can also be used as two independent 18 Kb blocks
+* ??? (CMT) = 10
+* * Each CMT contains one ??? (MMCM) and one ??? (PLL)
+* PCIe = 1
+* * Support up to x4 Gen 2
+* ??? (GTPs) = 16
+* XADC Blocks = 1
+* Total I/O Banks = 10
+* * Does not include configuration Bank 0
+* Max User I/O = 500
+* * Does not include GTP transceivers
+
+Additional notes specific to the package used by the Nexys Video development board.
+* Can combine 4 GTP
+* * ????
+* Total High-range (HR) I/O = 285
+* * Can support I/O voltage from 1.2V to 3.3V
+
+![Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)
+
+## Pins Associated with this Project
+This section will include the pins on the FPGA needed for this project based on the Nexys Video development board schematics.
+
+[TODO: Insert picture(s) of schematic highlighting the pins]
+[TODO: Insert table or list of pins and their associated features and capabilities]
