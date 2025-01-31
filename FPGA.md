@@ -53,6 +53,10 @@ Additional notes specific to the package used by the Nexys Video development boa
 
 ![Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)
 
+### Artix 7 FPGAs Device Diagram
+[TODO: Insert description of the device diagram]
+[TODO: Insert image reference]
+
 ## Pins Associated with this Project
 This section will include the pins on the FPGA needed for this project based on the Nexys Video development board schematics.
 
