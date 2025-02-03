@@ -51,7 +51,7 @@ Additional notes specific to the package used by the Nexys Video development boa
 * Total High-range (HR) I/O = 285
 * * Can support I/O voltage from 1.2V to 3.3V
 
-[Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)
+![Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)
 
 ### Artix 7 FPGAs Device Diagram
 [TODO: Insert description of the device diagram]
