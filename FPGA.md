@@ -70,8 +70,24 @@ The USB to UART connections are as follows:
 
 ![UART TX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_TX_FPGA.png)
 
-The schematics do not show any external pull-up or pull-down resistors connected to the UART nets.
+The schematics do not show any external pull-up or pull-down resistors connected to the UART nets. 
 
+### FT232R - USB to UART IC
+It appears that the FTDI FT232R 32-pin IC (IC16) is doing the conversion between USB 2.0 and UART. The following information is based on the development board schematics and the FT232R datasheet:
+* **UART RX = input** to the FT232R IC
+* * Input pins have an internal 200k Ohms pull-up resistor to VCCIO (3.3V).
+* **UART TX = output** to the FT232R IC
+* It is not USB bus powered. It is internally powered by the VCC5V0 voltage rail.
+* The UART interface and CBUS group pins are powered by the internal LDO regulator at **+3.3V**.
+* External reset pin is disabled by being left floating.
+* * **Need to verify by visually inspecting the development board.**
+* CBUS0 and CBUS1 are used as the factory default configuration of **TXLED#** and **RXLED#**.
+* Internal oscillator (12 MHz) is being used, since no external oscillator is available in the design. 
 
+### XC7A200T-1SBG484C - Artix 7 FPGA 
+The following information is based on the FPGA pins used by the FT232R IC for the USB to UART conversion:
+* UART TX/RX belong to I/O bank xx.
+* Logic levels supported for these pins are xxx
+*  
 
 ***
