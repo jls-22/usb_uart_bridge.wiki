@@ -14,3 +14,5 @@ This project uses the Nexys Video dev board. It includes the following major com
 4. [Nexys Video Reference Manual](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/nexys-video_rm.pdf)
 
 5. [Schematics](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/nexys_video_sch.pdf)
+
+6. [FT232R Datasheet](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/FT232R_datasheet.pdf)
