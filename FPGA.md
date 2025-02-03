@@ -21,7 +21,7 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 * * * Each slice contains:
 * * * * 4 ??? (LUTs) 
 * * * * 8 Flip-Flops
-* * * * Some slices can use their LUTs as distributed ??? (RAM) or ??? (SRLs) 
+* * * * Some slices can use their LUTs as distributed RAM or ??? (SRLs) 
 * * Max Distributed RAM (Kb) = 2,888
 * DSP48E1 Slices = 740
 * * Each DSP Slices contains:
@@ -60,5 +60,18 @@ Additional notes specific to the package used by the Nexys Video development boa
 ## Pins Associated with this Project
 This section will include the pins on the FPGA needed for this project based on the Nexys Video development board schematics.
 
-[TODO: Insert picture(s) of schematic highlighting the pins]
-[TODO: Insert table or list of pins and their associated features and capabilities]
+The USB to UART connections are as follows:
+
+**micro USB connector (J13) <---> FT232R (IC16) <---> Artix 7 XC7A200T-1SBG484C (IC20)**
+
+![micro USB to FT232R IC connection](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/USB_UART_Connector.png)
+
+![UART RX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_RX_FPGA.png)
+
+![UART TX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_TX_FPGA.png)
+
+The schematics do not show any external pull-up or pull-down resistors connected to the UART nets.
+
+
+
+***
