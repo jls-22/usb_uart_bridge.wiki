@@ -6,7 +6,8 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 
 ### Part Number Breakdown
 * XC7A200T - Device Type - XC7A = Artix 7
-* 1 - Speed Grade - ??
+* 1 - Speed Grade
+* * Refer to [DS181 - DC and AC Switching Characteristics](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/ds181_artix7_switching_characteristics.pdf)
 * SB - Package Type - Flip-Chip Lidless BGA (0.8 mm Pitch) 
 * G - Pb-Free Markings
 * 484 - Number of pins
