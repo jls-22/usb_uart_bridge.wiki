@@ -44,6 +44,7 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 * XADC Blocks = 1
 * Total I/O Banks = 10
 * * Does not include configuration Bank 0
+* * NOTE: An I/O Bank consists of 50 I/O Blocks (IOBs)
 * Max User I/O = 500
 * * Does not include GTP transceivers
 
@@ -99,8 +100,32 @@ It appears that the FTDI FT232R 32-pin IC (IC16) is doing the conversion between
 
 ### XC7A200T-1SBG484C - Artix 7 FPGA 
 The following information is based on the FPGA pins used by the FT232R IC for the USB to UART conversion:
-* UART TX/RX belong to I/O bank xx.
-* Logic levels supported for these pins are xxx
-*  
+* UART TX -- Pin V18 -- IO_L14P_T2_SRCC_14 
+* * IO Type = HR
+* * IO = I/O pin
+* * L14P = Dedicated, input/output; L = Differential pair, 14 = unique pair in the bank, P = positive side of the differential pair
+* * T2 = Multi-function, N/A (Direction); This pin belongs to the memory byte group 0-3
+* * SRCC = Multi-function, input; These are the clock capable I/Os driving BUFRs, BUFIOs, BUFGs, and MMCMs/PLLs. These pins become regular user I/Os when not needed for clocks.
+* * 14 = Bank 14
+* UART RX -- Pin AA19 -- IO_L15P_T2_DQS_RDWR_B_14 
+* * IO Type = HR
+* * IO = I/O pin
+* * L15P = Dedicated, input/output; L = Differential pair, 15 = unique pair in the bank, P = positive side of the differential pair
+* * T2_DQS = Multi-function, bidirectional; DDR DQS strobe pin that belongs to the memory byte group T0-T3
+* * RDWR_B = Multi-function, input; SelectMAP data bus direction control signal for ready (active High) or writing (active Low) configuration data
+* * 14 = Bank 14
+
+Below are table references for the I/O Standard supported by the HR I/O Bank Type
+
+![HR IO Standards Table - Part 1](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/HR_IO_Standards_1.png)  
+*HR IO Standards Table - Part 1*
+
+![HR IO Standards Table - Part 2](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/HR_IO_Standards_2.png)  
+*HR IO Standards Table - Part 2*
+
+![HR IO Standards Table - Part 3](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/HR_IO_Standards_3.png)  
+*HR IO Standards Table - Part 3*
+
+Refer to [UG471 - 7 Series FPGAs SelectIO Resources User Guide](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/ug471_7Series_SelectIO.pdf), PDF page 98 (Table 1-55), for additional information.
 
 ***
