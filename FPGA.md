@@ -12,7 +12,8 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 * 484 - Number of pins
 * C - Temperature Range - Commercial = Tj = 0C to +85C
 
-![Part Number Breakdown](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20Breakdown.png)
+![Part Number Breakdown](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20Breakdown.png)  
+*Part Number Breakdown*
 
 ### Features and Capabilities Summary
 * Logic Cells = 215,360
@@ -50,16 +51,20 @@ Additional notes specific to the package used by the Nexys Video development boa
 * Total High-range (HR) I/O = 285
 * * Can support I/O voltage from 1.2V to 3.3V
 
-![Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)
+![Features and Capabilities Summary](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Part%20Number%20with%20Device-Package%20Information.png)  
+*Features and Capabilities Summary*
 
 ### Artix 7 FPGAs Device Diagram
 See below for the different device diagrams.
 
-![FPGA Pinout Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Pinout%20Diagram.png)
+![FPGA Pinout Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Pinout%20Diagram.png)  
+*FPGA Pinout Diagram*
 
-![FPGA I/O Banks and Memory Groupings Diagrams](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20IO%20Banks%20and%20Memory%20Groupings.png)
+![FPGA I/O Banks and Memory Groupings Diagrams](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20IO%20Banks%20and%20Memory%20Groupings.png)  
+*FPGA I/O Banks and Memory Groupings Diagrams*
 
-![FPGA Power and GND Placement Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Power%20and%20GND%20Placement.png)
+![FPGA Power and GND Placement Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20Power%20and%20GND%20Placement.png)  
+*FPGA Power and GND Placement Diagram*
 
 ## Pins Associated with this Project
 This section will include the pins on the FPGA needed for this project based on the Nexys Video development board schematics.
@@ -68,11 +73,14 @@ The USB to UART connections are as follows:
 
 **micro USB connector (J13) <---> FT232R (IC16) <---> Artix 7 XC7A200T-1SBG484C (IC20)**
 
-![micro USB to FT232R IC connection](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/USB_UART_Connector.png)
+![micro USB to FT232R IC connection](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/USB_UART_Connector.png)  
+*micro USB to FT232R IC connection*
 
-![UART RX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_RX_FPGA.png)
+![UART RX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_RX_FPGA.png)  
+*UART RX connection to the Artix 7 FPGA*
 
-![UART TX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_TX_FPGA.png)
+![UART TX connection to the Artix 7 FPGA](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/UART_TX_FPGA.png)  
+*UART TX connection to the Artix 7 FPGA*
 
 The schematics do not show any external pull-up or pull-down resistors connected to the UART nets. 
 
