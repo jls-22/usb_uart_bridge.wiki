@@ -128,4 +128,25 @@ Below are table references for the I/O Standard supported by the HR I/O Bank Typ
 
 Refer to [UG471 - 7 Series FPGAs SelectIO Resources User Guide](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/ref/ug471_7Series_SelectIO.pdf), PDF page 98 (Table 1-55), for additional information.
 
+![Single-Ended HR IOB Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/Single-Ended_HR_IOB_Diagram.png)  
+*Single-Ended HR IOB Diagram*
+
+![Regular HR IOB Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/Regular_HR_IOB_Diagram.png)  
+*Regular HR IOB Diagram*
+
+List of the basic I/O logic resources:
+* Combinatorial input/output
+* 3-state output control
+* Registered input/output
+* Registered 3-state output control
+* Double-Data-Rate (DDR) input/output
+* DDR output 3-state control
+* IDELAY provides users control of an adjustable, fine-resolution delay taps
+* ODELAY provides users control of an adjustable, fine-resolution delay taps
+* SAME_EDGE output DDR mode
+* SAME_EDGE and SAME_EDGE_PIPELINED input DDR mode
+
+![Example HR Bank I/O Tile Diagram](https://github.com/jls-22/usb_uart_bridge/blob/main/documents/images/(XC7A200T-1SBG484C)%20FPGA%20HR%20Bank%20IO%20Tile%20Diagram.png)  
+*Example HR Bank I/O Tile Diagram*
+
 ***
