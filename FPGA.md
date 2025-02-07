@@ -5,7 +5,7 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 ## Artix 7 XC7A200T-1SBG484C
 
 ### Part Number Breakdown
-* XC7A200T - Device Type - XC7A = Artix 7 - 200T = ???
+* XC7A200T - Device Type - XC7A = Artix 7
 * 1 - Speed Grade - ??
 * SB - Package Type - Flip-Chip Lidless BGA (0.8 mm Pitch) 
 * G - Pb-Free Markings
@@ -19,9 +19,9 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 * Configurable Logic Blocks (CLBs)
 * * Slices = 33,650
 * * * Each slice contains:
-* * * * 4 ??? (LUTs) 
+* * * * 4 LUTs 
 * * * * 8 Flip-Flops
-* * * * Some slices can use their LUTs as distributed RAM or ??? (SRLs) 
+* * * * Some slices can use their LUTs as distributed RAM or Shift Register LUTs (SRLs) 
 * * Max Distributed RAM (Kb) = 2,888
 * DSP48E1 Slices = 740
 * * Each DSP Slices contains:
@@ -34,11 +34,11 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 * * 36 Kb = 365
 * * Max Kb = 13,140
 * * **NOTE:** Block RAMs are fundamentally 36 Kb in size; each block can also be used as two independent 18 Kb blocks
-* ??? (CMT) = 10
-* * Each CMT contains one ??? (MMCM) and one ??? (PLL)
+* Clock Management Tile (CMT) = 10
+* * Each CMT contains one Mixed-Mode Clock Manager (MMCM) and one Phased-Locked Loop (PLL)
 * PCIe = 1
 * * Support up to x4 Gen 2
-* ??? (GTPs) = 16
+* Gigabit Transceiver Ports (GTPs) = 16
 * XADC Blocks = 1
 * Total I/O Banks = 10
 * * Does not include configuration Bank 0
@@ -47,7 +47,6 @@ This page will cover the basic functionality of the FPGA used in the Nexys Video
 
 Additional notes specific to the package used by the Nexys Video development board.
 * Can combine 4 GTP
-* * ????
 * Total High-range (HR) I/O = 285
 * * Can support I/O voltage from 1.2V to 3.3V
 
