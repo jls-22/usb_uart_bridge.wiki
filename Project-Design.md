@@ -1,5 +1,8 @@
 This page will include the design details used for this project.
 
+# Coding Standards and Style Guides
+This project will use the [IEEE Std 1076-2008](https://faculty-web.msoe.edu/johnsontimoj/Common/FILES/VHDL_2008.pdf) VHDL language reference manual and the [VHDL Style Guide (VSG)](https://vhdl-style-guide.readthedocs.io/en/latest/index.html).
+
 # Pins Configuration
 These are the pins that will be used by the FPGA for this project.
 
